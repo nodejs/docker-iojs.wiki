@@ -1,1 +1,1 @@
-Welcome to the docker-iojs wiki!
+[Updating versions](./Updating-versions)
