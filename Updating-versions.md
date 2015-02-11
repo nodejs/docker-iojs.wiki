@@ -8,6 +8,13 @@
 
         cp -r 1.0 1.1
 
+    Then, update the `aliases` mapping in `generate-stackbrew-library.sh`, e.g:
+
+        declare -A aliases
+        aliases=(
+                [1.1]='1 latest'
+        )
+
     Also, here you can delete any branch directories which are now too old to be supported. (_Q: Do we have a deprecation policy?_)
 
 0. **Update version**
