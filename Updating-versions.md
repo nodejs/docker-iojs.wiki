@@ -29,13 +29,13 @@
 
         IOJS_TEST_VERSION=1.0.4
         cd 1.0/
-        docker build -t iojs:${IOJS_TEST_VERSION} .
-        docker build -t iojs:${IOJS_TEST_VERSION}-onbuild ./onbuild/
-        docker build -t iojs:${IOJS_TEST_VERSION}-slim ./slim/
-        docker run --rm -it iojs:${IOJS_TEST_VERSION} iojs --version
-        docker run --rm -it iojs:${IOJS_TEST_VERSION}-onbuild iojs --version
-        docker run --rm -it iojs:${IOJS_TEST_VERSION}-slim iojs --version
-        docker rmi iojs:${IOJS_TEST_VERSION}-slim iojs:${IOJS_TEST_VERSION}-onbuild iojs:${IOJS_TEST_VERSION}
+        sudo docker build -t iojs:${IOJS_TEST_VERSION} .
+        sudo docker build -t iojs:${IOJS_TEST_VERSION}-onbuild ./onbuild/
+        sudo docker build -t iojs:${IOJS_TEST_VERSION}-slim ./slim/
+        sudo docker run --rm -it iojs:${IOJS_TEST_VERSION} iojs --version
+        sudo docker run --rm -it iojs:${IOJS_TEST_VERSION}-onbuild iojs --version
+        sudo docker run --rm -it iojs:${IOJS_TEST_VERSION}-slim iojs --version
+        sudo docker rmi iojs:${IOJS_TEST_VERSION}-slim iojs:${IOJS_TEST_VERSION}-onbuild iojs:${IOJS_TEST_VERSION}
         cd ../
 
 0. **Commit & create pull request** (merge it right away if you are a collabolator)
